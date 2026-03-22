@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --color-khaki: #D2B48C;
+  --color-sand: #F5F5DC;
+  --color-earth-dark: #78582f;
+  --color-earth-medium: #9b7e51;
+  --color-earth-light: #dbb281;
+  --color-on-background: #4d453c;
+  --color-background: #fff8f2;
+  --color-surface: #fff2de;
+  --color-surface-container: #f4e9d9;
+  --color-primary: #78582f;
+  --color-on-primary: #ffffff;
+  
+  --font-headline: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Be Vietnam Pro", sans-serif;
+  
+  --radius-DEFAULT: 1.5rem;
+  --radius-lg: 2rem;
+  --radius-xl: 3rem;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-background font-body;
+  }
+}
+
+.headline-font {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.fur-gradient {
+  background: linear-gradient(135deg, rgba(210, 180, 140, 0.15), rgba(245, 245, 220, 0.3));
+}
+
+.earth-card {
+  background-color: #fff2de;
+  border: 1px solid rgba(120, 88, 47, 0.1);
+}
+
+.fur-shadow {
+  box-shadow: 0 12px 32px rgba(35, 26, 6, 0.08);
+}
+
+.glass-warm {
+  background: linear-gradient(135deg, rgba(210, 180, 140, 0.1) 0%, rgba(245, 245, 220, 0.2) 100%);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.organic-gradient {
+  background: linear-gradient(135deg, #f5eadc 0%, #ffffff 100%);
+}
+
+.mic-glow {
+  box-shadow: 0 0 50px rgba(120, 88, 47, 0.2);
+}
+
+.premium-gradient-btn {
+  background: linear-gradient(135deg, #78582f 0%, #dbb281 100%);
+}

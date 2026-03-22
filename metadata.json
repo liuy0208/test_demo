@@ -1,0 +1,8 @@
+{
+  "name": "PawPal 宠友",
+  "description": "PawPal is an AI-powered pet companion app that helps you track health, communicate with your pets, and share memories with the community.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
