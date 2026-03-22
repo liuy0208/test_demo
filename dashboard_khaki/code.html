@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-background": "#231a06",
+              "on-primary": "#fff8f2",
+              "surface-tint": "#78582f",
+              "primary": "#78582f",
+              "primary-container": "#dbb281",
+              "on-primary-container": "#231a06",
+              "secondary": "#a07c4f",
+              "secondary-container": "#f1e3d0",
+              "on-secondary-container": "#231a06",
+              "tertiary": "#6e5e40",
+              "tertiary-container": "#f5f5dc",
+              "background": "#fff8f2",
+              "surface": "#fff8f2",
+              "surface-variant": "#f1e3d0",
+              "on-surface": "#4d453c",
+              "on-surface-variant": "#786d5f",
+              "outline": "#8a7e70",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-low": "#fffcf8",
+              "surface-container": "#fff2de",
+              "surface-container-high": "#f7ecd9",
+              "surface-container-highest": "#f1e3d0",
+              "khaki": "#D2B48C",
+              "sand": "#F5F5DC",
+              "earth": "#78582f"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1.5rem", "lg": "2.5rem", "xl": "3.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #fff8f2;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: #231a06;
+        }
+        .fur-shadow {
+            box-shadow: 0 12px 32px rgba(35, 26, 6, 0.08);
+        }
+        .glass-warm {
+            background: linear-gradient(135deg, rgba(210, 180, 140, 0.1) 0%, rgba(245, 245, 220, 0.2) 100%);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="min-h-screen pb-32">
+<!-- TopAppBar (Shared Component Applied) -->
+<header class="fixed top-0 w-full z-50 flex items-center justify-between px-6 py-4 bg-[#fff2de] dark:bg-stone-900 transition-all duration-300">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container overflow-hidden ring-2 ring-primary/10">
+<img alt="Pet owner and golden retriever profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlw1H-fvIX0wjlk677jwQ6NUaFK0KCqwY6Vvb07ofJyOe-p8Mm1Zvk3jj2FKa6idRLKLb3MTP9NyqUdH4fRsSpD0KY_zlQXSICvUgMHVt_4KO4xqfXVXbi9IHOR6WlAUaOMYq0Fbsw9SmV8HJmQRudP2AgeJlfv4p0MvtRBCpBMqWTETuNDYysrQ9F4trArBY3KDubPp895VJ7kgfRvdJQhGcamFcuQJ7yg-Q-uOxc_Mu13-qnjoj9tckc-Jk-tWdhQ4dUjv63COE"/>
+</div>
+<h1 class="text-2xl font-extrabold tracking-tight text-[#78582f] dark:text-[#dbb281] font-['Plus_Jakarta_Sans']">宠友 PawPal</h1>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full text-[#78582f] hover:bg-[#ffeccb]/50 transition-colors scale-95 active:opacity-80">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</header>
+<main class="max-w-md mx-auto px-6 pt-24 space-y-8">
+<!-- Header Section -->
+<section class="space-y-1">
+<h2 class="text-3xl font-headline font-bold text-on-background tracking-tight">健康</h2>
+<p class="text-on-surface-variant font-body text-sm">今天又是元气满满的一天，来看看小乖的状态吧</p>
+</section>
+<!-- Bento Grid: Health Stats -->
+<section class="grid grid-cols-2 gap-4">
+<!-- Activity Card -->
+<div class="col-span-1 bg-surface-container-lowest p-6 rounded-[2rem] fur-shadow flex flex-col justify-between h-44">
+<div class="flex justify-between items-start">
+<div class="p-3 bg-khaki/20 rounded-2xl">
+<span class="material-symbols-outlined text-earth" data-icon="health_metrics" style="font-variation-settings: 'FILL' 1;">health_metrics</span>
+</div>
+<span class="text-[10px] font-bold text-earth bg-khaki/10 px-2.5 py-1 rounded-full">+12%</span>
+</div>
+<div>
+<p class="text-on-surface-variant text-xs font-semibold tracking-wide">今日运动</p>
+<p class="text-2xl font-headline font-extrabold mt-1 text-on-background">8,432 <span class="text-xs font-medium text-on-surface-variant">步</span></p>
+</div>
+</div>
+<!-- Calories Card -->
+<div class="col-span-1 bg-surface-container-lowest p-6 rounded-[2rem] fur-shadow flex flex-col justify-between h-44 border border-sand">
+<div class="flex justify-between items-start">
+<div class="p-3 bg-secondary/10 rounded-2xl">
+<span class="material-symbols-outlined text-secondary" data-icon="local_fire_department">local_fire_department</span>
+</div>
+</div>
+<div>
+<p class="text-on-surface-variant text-xs font-semibold tracking-wide">消耗热量</p>
+<p class="text-2xl font-headline font-extrabold mt-1 text-on-background">320 <span class="text-xs font-medium text-on-surface-variant">千卡</span></p>
+</div>
+</div>
+<!-- Sleep Card -->
+<div class="col-span-2 bg-surface-container-lowest p-6 rounded-[2rem] fur-shadow flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="p-4 bg-sand rounded-3xl">
+<span class="material-symbols-outlined text-tertiary" data-icon="bedtime">bedtime</span>
+</div>
+<div>
+<p class="text-on-surface-variant text-xs font-semibold tracking-wide">深度睡眠</p>
+<p class="text-xl font-headline font-extrabold text-on-background">10小时 15分</p>
+</div>
+</div>
+<div class="w-16 h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="bg-earth h-full w-[85%] rounded-full"></div>
+</div>
+</div>
+</section>
+<!-- AI Symptom Checker: Large Hero Card -->
+<section>
+<div class="relative overflow-hidden bg-earth text-on-primary p-8 rounded-lg fur-shadow group active:scale-[0.98] transition-all duration-300">
+<div class="absolute -right-12 -top-12 w-48 h-48 bg-white/10 rounded-full blur-3xl group-hover:scale-125 transition-transform"></div>
+<div class="relative z-10 flex flex-col gap-5">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-khaki" data-icon="psychology">psychology</span>
+<span class="text-[10px] font-bold tracking-widest uppercase opacity-80">AI 智能助手</span>
+</div>
+<div class="space-y-2">
+<h3 class="text-2xl font-headline font-bold leading-tight">AI 症状自查</h3>
+<p class="text-sm opacity-90 font-body leading-relaxed max-w-[85%]">发现宠物行为异常？上传照片或描述症状，AI 实时为您提供专业分析与建议。</p>
+</div>
+<button class="mt-2 w-max bg-khaki text-on-primary-container px-8 py-3.5 rounded-full font-bold text-sm hover:brightness-105 active:scale-95 transition-all">
+                        立即开始自查
+                    </button>
+</div>
+</div>
+</section>
+<!-- AI Recommendations: Spark Component -->
+<section class="space-y-4">
+<div class="flex items-center justify-between">
+<h3 class="text-lg font-headline font-bold flex items-center gap-2 text-on-background">
+<span class="material-symbols-outlined text-earth scale-75" data-icon="colors_spark" style="font-variation-settings: 'FILL' 1;">colors_spark</span>
+                    AI 健康贴士
+                </h3>
+</div>
+<div class="glass-warm p-6 rounded-lg border border-khaki/20 space-y-4 fur-shadow">
+<p class="text-sm text-on-background leading-relaxed font-body">
+<span class="font-bold text-earth">小建议：</span>根据小乖最近三天的睡眠曲线，深度睡眠略有下降。建议检查一下睡垫是否过于潮湿，或适当增加傍晚的活动量。
+                </p>
+<div class="flex gap-2">
+<span class="text-[10px] bg-white/70 px-3 py-1.5 rounded-full text-on-surface-variant font-semibold">睡眠分析</span>
+<span class="text-[10px] bg-white/70 px-3 py-1.5 rounded-full text-on-surface-variant font-semibold">环境建议</span>
+</div>
+</div>
+</section>
+<!-- Reminders / Timeline -->
+<section class="space-y-4">
+<h3 class="text-lg font-headline font-bold text-on-background">近期提醒</h3>
+<div class="space-y-3">
+<div class="flex items-center gap-4 p-5 bg-surface-container-low rounded-[1.5rem] border border-sand hover:bg-surface-container transition-colors">
+<div class="w-14 h-14 flex-shrink-0 bg-white rounded-2xl flex items-center justify-center text-earth shadow-sm border border-sand/50">
+<span class="material-symbols-outlined" data-icon="vaccines">vaccines</span>
+</div>
+<div class="flex-grow">
+<h4 class="text-sm font-bold text-on-background">年度狂犬疫苗接种</h4>
+<p class="text-xs text-on-surface-variant font-medium">距离接种还有 3 天</p>
+</div>
+<div class="text-right">
+<span class="text-[10px] font-bold text-white bg-earth px-3 py-1 rounded-full">加急</span>
+</div>
+</div>
+<div class="flex items-center gap-4 p-5 bg-surface-container-low rounded-[1.5rem] border border-sand hover:bg-surface-container transition-colors group">
+<div class="w-14 h-14 flex-shrink-0 bg-white rounded-2xl flex items-center justify-center text-secondary shadow-sm border border-sand/50">
+<span class="material-symbols-outlined" data-icon="medical_services">medical_services</span>
+</div>
+<div class="flex-grow">
+<h4 class="text-sm font-bold text-on-background">宠物诊所常规体检</h4>
+<p class="text-xs text-on-surface-variant font-medium">10月24日 14:30 · 阳光动物医院</p>
+</div>
+<span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Shared Component Applied) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-8 pt-4 bg-[#fff8f2]/80 dark:bg-stone-950/80 backdrop-blur-xl rounded-t-[3rem] shadow-[0_-4px_24px_rgba(35,26,6,0.06)]">
+<!-- Active Item: 健康 -->
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#78582f] to-[#dbb281] text-white rounded-full px-5 py-2 tap-highlight-none active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="medical_services" style="font-variation-settings: 'FILL' 1;">medical_services</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[11px] font-semibold tracking-wide mt-0.5">健康</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#4d453c] dark:text-stone-400 px-5 py-2 hover:text-[#78582f] dark:hover:text-[#dbb281] tap-highlight-none active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="chat_bubble">chat_bubble</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[11px] font-semibold tracking-wide mt-0.5">沟通</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#4d453c] dark:text-stone-400 px-5 py-2 hover:text-[#78582f] dark:hover:text-[#dbb281] tap-highlight-none active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[11px] font-semibold tracking-wide mt-0.5">社区</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#4d453c] dark:text-stone-400 px-5 py-2 hover:text-[#78582f] dark:hover:text-[#dbb281] tap-highlight-none active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="pets">pets</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[11px] font-semibold tracking-wide mt-0.5">陪伴</span>
+</a>
+</nav>
+<!-- FAB -->
+<button class="fixed bottom-28 right-6 w-14 h-14 bg-earth text-on-primary rounded-full shadow-lg flex items-center justify-center active:scale-95 transition-transform z-40">
+<span class="material-symbols-outlined text-3xl" data-icon="add">add</span>
+</button>
+</body></html>

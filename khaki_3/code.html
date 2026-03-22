@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-highest": "#f3e0c0",
+              "on-secondary-fixed-variant": "#584324",
+              "on-tertiary-fixed-variant": "#474836",
+              "tertiary-fixed-dim": "#c8c8b0",
+              "on-primary": "#ffffff",
+              "outline-variant": "#d1c5b8",
+              "tertiary-fixed": "#e4e4cc",
+              "on-primary-fixed": "#2a1700",
+              "on-primary-fixed-variant": "#5e411a",
+              "surface-dim": "#ead8b8",
+              "on-secondary-fixed": "#281801",
+              "on-primary-container": "#61431c",
+              "on-tertiary": "#ffffff",
+              "primary-fixed": "#ffddb7",
+              "secondary-fixed": "#feddb3",
+              "secondary-container": "#fbdbb0",
+              "surface-tint": "#78582f",
+              "inverse-primary": "#eabf8d",
+              "background": "#fff8f2",
+              "outline": "#7f766a",
+              "tertiary": "#5e604d",
+              "on-tertiary-container": "#494a38",
+              "on-secondary": "#ffffff",
+              "primary-container": "#dbb281",
+              "surface-container-low": "#fff2de",
+              "surface-container-high": "#f9e6c5",
+              "on-tertiary-fixed": "#1b1d0e",
+              "on-surface-variant": "#4d453c",
+              "error-container": "#ffdad6",
+              "surface-container": "#ffeccb",
+              "primary-fixed-dim": "#eabf8d",
+              "secondary-fixed-dim": "#e1c299",
+              "surface": "#fff8f2",
+              "surface-container-lowest": "#ffffff",
+              "surface-bright": "#fff8f2",
+              "primary": "#78582f",
+              "on-surface": "#231a06",
+              "surface-variant": "#f3e0c0",
+              "error": "#ba1a1a",
+              "tertiary-container": "#babaa3",
+              "secondary": "#725a39",
+              "inverse-on-surface": "#ffefd4",
+              "inverse-surface": "#392f19",
+              "on-secondary-container": "#765f3d",
+              "on-error": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        display: inline-block;
+        line-height: 1;
+        text-transform: none;
+        letter-spacing: normal;
+        word-wrap: normal;
+        white-space: nowrap;
+        direction: ltr;
+      }
+      .glass-effect {
+        backdrop-filter: blur(20px);
+        background-color: rgba(255, 255, 255, 0.8);
+      }
+      .premium-gradient-btn {
+        background: linear-gradient(135deg, #78582f 0%, #dbb281 100%);
+      }
+      body {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        background-color: #fff8f2;
+        color: #231a06;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-6 py-4 w-full bg-transparent">
+<div class="flex items-center gap-4">
+<button class="hover:bg-amber-100/20 rounded-full transition-colors scale-95 active:duration-150 p-2">
+<span class="material-symbols-outlined text-amber-900 dark:text-amber-100 text-2xl">arrow_back</span>
+</button>
+<h1 class="font-['Plus_Jakarta_Sans'] font-bold text-lg text-amber-900 dark:text-amber-50">Pet Memory</h1>
+</div>
+<button class="hover:bg-amber-100/20 rounded-full transition-colors scale-95 active:duration-150 p-2">
+<span class="material-symbols-outlined text-amber-900 dark:text-amber-100 text-2xl">more_vert</span>
+</button>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow pt-24 px-6 pb-32 max-w-2xl mx-auto w-full">
+<!-- Hero Image Container (Asymmetric Breathing Room) -->
+<section class="mb-12 relative">
+<div class="w-full aspect-[4/5] overflow-hidden rounded-full shadow-sm">
+<img alt="Happy Golden Retriever in a sunny park" class="w-full h-full object-cover" data-alt="Happy golden retriever in a sunlit park" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCOp0aU7O9PqlgFUSfer6dUWBg5bUWJ43QI7vuuWJChmmYvdGyPbkm3JjUJMkVjYsFQN0BzCjaeN3y7upd3OGdIprSugz5_kbdJr_ZrbHlLAktoOXY2kuWimcvmegJOE1Aqx6xAlyNgyL6myPgu6xUR51_nNxw_wsUTd1UdvgV_UEtWZ52UdYt6SI2zUmOVW6pYgHPY05iQW4c9ibAzeDg25GAeU3K8sU0k3MhDK6BsGbGSJulWhI35-SrFHgGhpcqT3GAAojvz1k"/>
+</div>
+<!-- Metadata - Subtly Anchored -->
+<div class="mt-8 flex flex-col items-center text-center">
+<div class="flex items-center gap-2 text-on-surface-variant/70 mb-1">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+<span class="text-xs tracking-widest font-medium uppercase">3月22日</span>
+<span class="mx-1 opacity-30">•</span>
+<span class="material-symbols-outlined text-[18px]">schedule</span>
+<span class="text-xs tracking-widest font-medium uppercase">10:30 AM</span>
+</div>
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[18px]">location_on</span>
+<span class="font-semibold text-sm">上海</span>
+</div>
+</div>
+</section>
+<!-- Input Area - Minimalist Tactile -->
+<section class="space-y-6">
+<div class="group">
+<label class="block text-xs font-bold text-primary mb-3 ml-4 tracking-widest uppercase">Memory Note</label>
+<div class="relative">
+<textarea class="w-full bg-surface-container-low border-none rounded-xl p-6 text-on-surface placeholder:text-on-surface-variant/40 focus:ring-2 focus:ring-primary/20 focus:bg-surface-container transition-all resize-none font-medium leading-relaxed" placeholder="用一句话描述这片刻..." rows="3"></textarea>
+</div>
+</div>
+<!-- Action Area -->
+<div class="flex justify-end items-center pt-4">
+<button class="premium-gradient-btn text-on-primary px-10 py-4 rounded-full flex items-center gap-3 shadow-lg shadow-primary/10 hover:shadow-primary/20 transition-all active:scale-95 group">
+<span class="font-bold tracking-wide">分享</span>
+<span class="material-symbols-outlined text-[20px] group-hover:translate-x-1 transition-transform">send</span>
+</button>
+</div>
+</section>
+<!-- Featured Pet Bio Asymmetric Component -->
+<section class="mt-16 bg-primary-fixed rounded-lg p-8 flex items-center gap-6 relative overflow-visible">
+<div class="flex-1">
+<h3 class="font-headline font-extrabold text-2xl text-on-primary-fixed mb-1">Sunny</h3>
+<p class="text-on-primary-fixed-variant text-sm leading-snug">
+                    Today he found his favorite tennis ball under the oak tree. The light was perfect.
+                </p>
+</div>
+<div class="w-24 h-24 rounded-full border-4 border-surface overflow-hidden shrink-0 shadow-xl -mr-12 -mt-4">
+<img alt="Small dog profile" class="w-full h-full object-cover" data-alt="Golden retriever closeup profile looking left" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmwHnhqkr02-TH7BXIA42FrBv7SnouamiPFewzXjOc8P7P4tSmYEgqFMC5ct_q-zU9h75MMrGUZY81u0KAcaRODtdWTcJLl4WiGnYtZDrc0Yv6wjhoSTEzav3q06WH3CBEUZoXHd2dpMWtXxYAKCNKwvYc7gEpKPUKHHftbPts9Aiw_Nvw-xcOlFmt7NuRHWEq5ksOUD6a_84OnjJD-ZW1yVWWJDkavztfS29y3nQtEPG4RvkO7IXlSJtDDhHkrefMnx9OgHawlUU"/>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="rounded-t-[3rem] w-full mt-auto bg-orange-50/50 dark:bg-stone-900/50 backdrop-blur-md flex flex-col items-center gap-2 p-8 w-full">
+<div class="flex gap-6 mb-2">
+<a class="text-amber-700/60 hover:text-amber-900 transition-colors font-['Plus_Jakarta_Sans'] text-xs tracking-wide" href="#">Privacy</a>
+<a class="text-amber-700/60 hover:text-amber-900 transition-colors font-['Plus_Jakarta_Sans'] text-xs tracking-wide" href="#">Terms</a>
+</div>
+<p class="font-['Plus_Jakarta_Sans'] text-xs tracking-wide text-amber-800 dark:text-amber-200 opacity-80">
+            Velvet Paw Memory Sanctuary
+        </p>
+</footer>
+</body></html>

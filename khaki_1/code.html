@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>宠友 PawPal - 陪伴</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "khaki": "#D2B48C",
+            "sand": "#F5F5DC",
+            "earth-dark": "#78582f",
+            "earth-medium": "#9b7e51",
+            "earth-light": "#dbb281",
+            "on-background": "#4d453c",
+            "background": "#fff8f2",
+            "surface": "#fff2de",
+            "surface-container": "#f4e9d9",
+            "primary": "#78582f",
+            "on-primary": "#ffffff",
+          },
+          fontFamily: {
+            "headline": ["Plus Jakarta Sans"],
+            "body": ["Be Vietnam Pro"],
+            "label": ["Be Vietnam Pro"]
+          },
+          borderRadius: {
+            "DEFAULT": "1.5rem",
+            "lg": "2rem",
+            "xl": "3rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body { font-family: 'Be Vietnam Pro', sans-serif; background-color: #fff8f2; color: #4d453c; }
+    .headline-font { font-family: 'Plus Jakarta Sans', sans-serif; }
+    .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    .fur-gradient { background: linear-gradient(135deg, rgba(210, 180, 140, 0.15), rgba(245, 245, 220, 0.3)); }
+    .earth-card { background-color: #fff2de; border: 1px solid rgba(120, 88, 47, 0.1); }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background min-h-screen pb-32">
+<!-- TopAppBar (Shared Component 8) -->
+<header class="fixed top-0 w-full z-50 flex items-center justify-between px-6 py-4 bg-[#fff2de] dark:bg-stone-900">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-earth-light/20 shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Pet owner smiling profile portrait" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfeKHHQMkrcIczDh-AL4Y0P0Acpx9ZDUMj0l7mwqhP4mXghD6jJ_EInibA-Ekx4g-tauh6nxACmKt6USel83jEzc_sPSK0k1PzvHnUWSGnkJiFQ3f5V_Hpmv9ZAmFJWVg5oRGTzP6C1didu7wrTvarBNbt3_lZnfk7w5asm281fcmyFJysSV7INA0a8Kgcm74CTn7dw9OW7QancufMvEqLB5GK-j0NuShI2aR4h-mcPvDUf0EdEcarE4cFGxj0R4DOAdXgPD7VSm0"/>
+</div>
+<span class="text-2xl font-extrabold tracking-tight text-[#78582f] dark:text-[#dbb281] font-['Plus_Jakarta_Sans']">宠友 PawPal</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="scale-95 active:opacity-80 transition-all duration-300 text-[#78582f] dark:text-[#dbb281] hover:bg-[#ffeccb]/50 p-2 rounded-full">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+</div>
+</header>
+<main class="pt-24 px-6 space-y-8 max-w-2xl mx-auto">
+<!-- Hero Section: Companionship Stats -->
+<section class="space-y-4">
+<h1 class="text-3xl font-extrabold headline-font text-earth-dark tracking-tight">陪伴</h1>
+<div class="fur-gradient rounded-xl p-6 border border-khaki/20 flex items-center justify-between">
+<div>
+<p class="text-sm font-semibold opacity-70">相伴总时长</p>
+<p class="text-4xl font-bold headline-font text-earth-dark mt-1">1,248 <span class="text-lg font-medium opacity-60">天</span></p>
+</div>
+<div class="w-16 h-16 bg-white/60 backdrop-blur-sm rounded-full flex items-center justify-center shadow-inner">
+<span class="material-symbols-outlined text-earth-dark text-3xl" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+</div>
+</section>
+<!-- Visual Calendar Section -->
+<section class="space-y-4">
+<div class="flex items-center justify-between">
+<h2 class="text-xl font-bold headline-font text-earth-dark">陪伴日历</h2>
+<div class="flex gap-2">
+<span class="text-sm font-semibold opacity-60">2023年 11月</span>
+</div>
+</div>
+<div class="bg-surface rounded-[2rem] p-6 shadow-[0_8px_32px_rgba(120,88,47,0.08)]">
+<div class="grid grid-cols-7 gap-y-4 text-center">
+<!-- Weekdays -->
+<div class="text-[10px] font-bold opacity-40 uppercase tracking-widest">Sun</div>
+<div class="text-[10px] font-bold opacity-40 uppercase tracking-widest">Mon</div>
+<div class="text-[10px] font-bold opacity-40 uppercase tracking-widest">Tue</div>
+<div class="text-[10px] font-bold opacity-40 uppercase tracking-widest">Wed</div>
+<div class="text-[10px] font-bold opacity-40 uppercase tracking-widest">Thu</div>
+<div class="text-[10px] font-bold opacity-40 uppercase tracking-widest">Fri</div>
+<div class="text-[10px] font-bold opacity-40 uppercase tracking-widest">Sat</div>
+<!-- Days Grid -->
+<div class="h-10 flex items-center justify-center opacity-20">29</div>
+<div class="h-10 flex items-center justify-center opacity-20">30</div>
+<div class="h-10 flex items-center justify-center font-semibold">1</div>
+<div class="h-10 flex items-center justify-center font-semibold">2</div>
+<div class="h-10 flex flex-col items-center justify-center">
+<span class="font-semibold">3</span>
+<span class="material-symbols-outlined text-[10px] text-earth-dark" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+<div class="h-10 flex items-center justify-center font-semibold">4</div>
+<div class="h-10 flex flex-col items-center justify-center">
+<span class="font-semibold">5</span>
+<span class="material-symbols-outlined text-[10px] text-earth-dark" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+<div class="h-10 flex items-center justify-center font-semibold">6</div>
+<div class="h-10 flex items-center justify-center font-semibold bg-khaki/20 rounded-full text-earth-dark">7</div>
+<div class="h-10 flex flex-col items-center justify-center">
+<span class="font-semibold">8</span>
+<span class="material-symbols-outlined text-[10px] text-earth-dark" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+<div class="h-10 flex items-center justify-center font-semibold">9</div>
+<div class="h-10 flex items-center justify-center font-semibold">10</div>
+<div class="h-10 flex flex-col items-center justify-center">
+<span class="font-semibold">11</span>
+<span class="material-symbols-outlined text-[10px] text-earth-dark" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+<div class="h-10 flex items-center justify-center font-semibold">12</div>
+<div class="h-10 flex items-center justify-center font-semibold">13</div>
+<div class="h-10 flex items-center justify-center font-semibold">14</div>
+<div class="h-10 flex items-center justify-center font-semibold">15</div>
+<div class="h-10 flex items-center justify-center font-semibold">16</div>
+<div class="h-10 flex flex-col items-center justify-center">
+<span class="font-semibold">17</span>
+<span class="material-symbols-outlined text-[10px] text-earth-dark" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+<div class="h-10 flex items-center justify-center font-semibold">18</div>
+<div class="h-10 flex items-center justify-center font-semibold">19</div>
+</div>
+</div>
+</section>
+<!-- Log New Adventure Action Button -->
+<section class="flex justify-center -mt-4">
+<button class="bg-gradient-to-r from-earth-dark to-earth-medium text-white px-8 py-4 rounded-full font-bold shadow-lg shadow-earth-dark/20 flex items-center gap-3 scale-95 active:scale-90 transition-all duration-300">
+<span class="material-symbols-outlined">add_a_photo</span>
+<span>记录新探险</span>
+</button>
+</section>
+<!-- Growth Milestones Bento Grid -->
+<section class="space-y-4">
+<div class="flex items-center justify-between">
+<h2 class="text-xl font-bold headline-font text-earth-dark">成长里程碑</h2>
+<button class="text-earth-dark text-sm font-bold">查看全部</button>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<!-- Large Milestone -->
+<div class="col-span-2 relative h-48 rounded-[2rem] overflow-hidden group border border-khaki/10">
+<img class="w-full h-full object-cover" data-alt="Golden Retriever puppy sitting in grass" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfdivjH3ZAOs0tLg5L7nzHOq0SzDv95S4SzTrcu_rVBs7OUdbZU_bfbQGSmB8I8p14lJ5c4wVZVM9jo5okGIrqCjewHAsFmAolNnjeP3-MPwnGHpaokz9q25AfQJr5EtYLS83Na1B45rxtW5sgpYih2mXhEgvQDiqf2Rugtsn0XY0AxfpIsqYpHOwJj3vLrOaK6tQ4ydUhKb8ITeZCR5OHTP5ufH6I2CIcZuWxyQHxDcdKVdkXZNGcZ0fcqcNjy70MmL5iXTUMXRs"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent flex flex-col justify-end p-6">
+<span class="text-[10px] font-bold text-white/80 uppercase tracking-widest">11月 12日</span>
+<p class="text-white font-bold text-lg">第一次在公园跑步</p>
+</div>
+</div>
+<!-- Small Milestones -->
+<div class="bg-surface rounded-2xl p-3 flex items-center gap-3 border border-earth-light/10">
+<div class="w-14 h-14 rounded-xl overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="Small dog sleeping on a cushion" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIXaAf8DLY1DRlruC4cWcf6Xr_xMSZ2wbuAxZ1jg-8w-D5qPfybXiKu1w9AYUc852BO2FKFlN4kJiZ07mVPEWOxucLSg8OusIQfwCFKV9csMiqCl9G6k6FOf03F6YLVM4jt3cL-bAFmqfWnLmS8WCLjoyR4v79EQnrUAO9YhXlvfDDHXiAAvheg379vSjQcLaye2t4MC1ldcbnAQSQV3DDAG08oQAcsviZym77lFO2Dr-kdcoZgPpPV5hm3EMd3dJEA4ix611Wn7I"/>
+</div>
+<div>
+<p class="text-[10px] font-bold opacity-40">10月 28日</p>
+<p class="text-xs font-bold leading-tight text-earth-dark">学会了坐下</p>
+</div>
+</div>
+<div class="bg-surface rounded-2xl p-3 flex items-center gap-3 border border-earth-light/10">
+<div class="w-14 h-14 rounded-xl overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="Close up of a dog wet nose" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFMAWuzXXSRPr13t3hMbINDjBBRcZ_V07zPAxbYd3ekcM8VyWhPxSpkDNrH-QQnKAChKvIZ8iQTXBcYEJnPJIAYEooC1F6DminKY1kTgcCI_zxUbmNyAQNCjPldgn4cf_lOKo0vdXK6IviO72MbvT5lIjmX5xqWg7R5bkJ6WsmVdSZaCBdjS9AmHqnkNfG4BvjjC3UcuHyzVj5nNNUb7x8cLk7CI4ggasqcl3MopVlyw04QlD423XAOJjeQyUG1Wf9Ir-8CWWPgWQ"/>
+</div>
+<div>
+<p class="text-[10px] font-bold opacity-40">10月 15日</p>
+<p class="text-xs font-bold leading-tight text-earth-dark">换了新项圈</p>
+</div>
+</div>
+</div>
+</section>
+<!-- AI Memory Insight (Signature Spark) -->
+<section class="fur-gradient p-6 rounded-[2rem] border border-khaki/20 space-y-3 relative overflow-hidden">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-earth-dark text-sm" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<h3 class="text-[11px] font-bold text-earth-dark uppercase tracking-widest">AI 陪伴观察</h3>
+</div>
+<p class="text-earth-dark/90 leading-relaxed italic text-sm">
+      “最近 7 天，你和麦克斯共度了 42 小时的高质量时间。在周三的探险中，麦克斯的活力值达到了巅峰。建议本周末安排一次户外郊游。”
+    </p>
+<div class="absolute -right-4 -bottom-4 opacity-[0.03]">
+<span class="material-symbols-outlined text-9xl">pets</span>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Shared Component 8) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-8 pt-4 bg-[#fff8f2]/80 dark:bg-stone-950/80 backdrop-blur-xl rounded-t-[3rem] shadow-[0_-4px_24px_rgba(35,26,6,0.06)]">
+<a class="flex flex-col items-center justify-center text-[#4d453c] dark:text-stone-400 px-5 py-2 tap-highlight-none active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="medical_services">medical_services</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[11px] font-semibold tracking-wide mt-1">健康</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#4d453c] dark:text-stone-400 px-5 py-2 tap-highlight-none active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="chat_bubble">chat_bubble</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[11px] font-semibold tracking-wide mt-1">沟通</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#4d453c] dark:text-stone-400 px-5 py-2 tap-highlight-none active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[11px] font-semibold tracking-wide mt-1">社区</span>
+</a>
+<!-- Active Tab: 陪伴 -->
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#78582f] to-[#dbb281] text-white rounded-full px-5 py-2 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="pets" style="font-variation-settings: 'FILL' 1;">pets</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[11px] font-semibold tracking-wide mt-1">陪伴</span>
+</a>
+</nav>
+</body></html>

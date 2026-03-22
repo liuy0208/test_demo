@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>沟通 - 宠友 PawPal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be_Vietnam_Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-background": "#4d453c",
+              "on-primary": "#ffffff",
+              "surface-tint": "#78582f",
+              "secondary-container": "#dbb281",
+              "primary-container": "#fff2de",
+              "on-secondary": "#ffffff",
+              "outline": "#8a8176",
+              "primary": "#78582f",
+              "secondary": "#a67c52",
+              "error": "#b41340",
+              "background": "#fff8f2",
+              "surface": "#fff8f2",
+              "surface-variant": "#f2e9de",
+              "on-surface-variant": "#6b6257",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-low": "#faf3eb",
+              "surface-container": "#f5eadc",
+              "surface-container-high": "#efe0cf",
+              "surface-container-highest": "#e8d6c2",
+              "khaki": "#D2B48C",
+              "sand": "#F5F5DC"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Be Vietnam Pro"],
+              "label": ["Be Vietnam Pro"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Be Vietnam Pro', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .organic-gradient {
+            background: linear-gradient(135deg, #f5eadc 0%, #ffffff 100%);
+        }
+        .fur-shadow {
+            box-shadow: 0 10px 30px -5px rgba(120, 88, 47, 0.1);
+        }
+        .mic-glow {
+            box-shadow: 0 0 50px rgba(120, 88, 47, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col pb-32">
+<header class="fixed top-0 w-full z-50 flex items-center justify-between px-6 py-4 bg-[#fff2de] dark:bg-stone-900">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container overflow-hidden border-2 border-white/50">
+<img class="w-full h-full object-cover" data-alt="Pet owner minimalist profile avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOJmNIMVTwJiL6OAHJmQDaYpL9JTX2BNK_SqFP6IUksN4uKZVOtiklEa0pTb_P69dpLUaCfZ2q2bNK7YRXqUYbr0ZhAO8Yy9eFLrTO3sx5jazbdXL7ZZtQm6TmOx5578QihlAlcc_TWJPWFDEmnwKMz0vrSwv7uRGkCDRGRsR3qSpuD-4mzOR1ehSP8j-8ojIO9Zzq8ZdgRks5L0T8z4tqqOSxmFiAdZIvqq8u3vjaSufBnaLtkmJ__SVn-JSek_4c-DYIhgPs7yA"/>
+</div>
+<h1 class="text-lg font-bold text-[#78582f] dark:text-[#dbb281] font-['Plus_Jakarta_Sans'] tracking-tight">宠友 PawPal</h1>
+</div>
+<button class="text-[#78582f] hover:bg-[#ffeccb]/50 dark:hover:bg-stone-800 transition-all duration-300 scale-95 active:opacity-80 p-2 rounded-full">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</header>
+<main class="flex-1 px-6 pt-24 space-y-8 max-w-2xl mx-auto w-full">
+<section class="space-y-2">
+<h2 class="text-3xl font-headline font-extrabold tracking-tight text-primary">沟通</h2>
+<p class="text-on-surface-variant font-body">与您的宠物进行实时情感对话</p>
+</section>
+<section class="grid grid-cols-1 gap-6">
+<div class="organic-gradient p-6 rounded-3xl border border-[#e8d6c2] space-y-4 fur-shadow">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">psychology</span>
+<h3 class="font-headline font-bold text-secondary">AI 情感洞察</h3>
+</div>
+<div class="flex items-start gap-4 bg-white/60 p-5 rounded-[2rem] border border-white/40">
+<div class="w-14 h-14 rounded-full overflow-hidden flex-shrink-0 border-2 border-[#dbb281]/20">
+<img class="w-full h-full object-cover" data-alt="Happy golden retriever close up" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC78K6Y8pMz736gUVcUVx8oFEW3NmHKXE8dm9MCZn75LJqt1DdKljKT_-PVvO8nPJ9dB8kWmayH4NKH9IMbw300gIc4t5MPli2FsR79QIQlBfYfYFTKMXFEspym2kTLaSrSwC1CSKCWNab3sx1i-IhNoxbFG2DDQFGHo2LIv6VfI5V24XAnjnCNTw-BRWUmqP5vacYNRQVfzAbylSaMJ9zL1MDpMYtopmeKChku93fCoPEAAzDA6qUw6ZHrgSAUOXwNp7IJhaNgynk"/>
+</div>
+<div class="space-y-3">
+<p class="font-body text-sm leading-relaxed text-on-background">可乐现在感到非常<strong>放松</strong>且有<strong>好奇心</strong>。它持续的低频摆尾和专注的眼神表明它正期待与您互动。</p>
+<div class="flex gap-2">
+<span class="px-3 py-1 bg-[#dbb281]/20 text-secondary text-xs font-bold rounded-full">快乐 85%</span>
+<span class="px-3 py-1 bg-primary-container text-primary text-xs font-bold rounded-full">想玩耍</span>
+</div>
+</div>
+</div>
+</div>
+<div class="space-y-6">
+<div class="flex flex-col space-y-5">
+<div class="flex items-end gap-3 max-w-[85%]">
+<div class="w-10 h-10 rounded-full bg-surface-container-high overflow-hidden flex-shrink-0 mb-1 border-2 border-white shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Pet icon for chat message" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZS_1D1NRA_kLo8L3v9VS-NEEbJ1VqDoI0qYBmC7YC5LAOfkg0pQGGd7rrC9jLILNUScir8E9z3m7VTrBwXi5MgOTjEvLSLd_vwewz4nmOzrCyD8bTypnpLMC45bS3-dg6Ymb2nXJnxj5UA1okWHSY3Ymfe2YgiC41kmphGWTJdQXNGj8z6h9bkoqYHVvo4UQ4tEnzbPfOJuZGpDCM2uVzxsDfbSUpauB0dmal4fYpqMCwcbxefftdY5okTWxuQ58R_dDiO5lVK1I"/>
+</div>
+<div class="bg-surface-container-low p-4 rounded-[1.5rem] rounded-bl-none text-on-background border border-[#e8d6c2]/30 shadow-sm">
+<p class="font-body text-sm leading-relaxed">汪！汪汪！（我想去公园追那个红色的球）</p>
+</div>
+</div>
+<div class="flex flex-col items-end space-y-1">
+<div class="bg-primary p-4 rounded-[1.5rem] rounded-br-none text-on-primary max-w-[85%] shadow-md">
+<p class="font-body text-sm leading-relaxed">好呀可乐，我们等会儿就出发！</p>
+</div>
+<span class="text-[10px] text-on-surface-variant px-2 font-medium">已读 14:20</span>
+</div>
+<div class="flex items-end gap-3 max-w-[85%]">
+<div class="w-10 h-10 rounded-full bg-surface-container-high overflow-hidden flex-shrink-0 mb-1 border-2 border-white shadow-sm">
+<img class="w-full h-full object-cover" data-alt="Pet icon for chat message" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAw9DjPompfiXsZPU_Bq2nefPVwiilmxv_rpMABdxq0n3cDG9JiHRGlfqPr0IPDeIct8IP2jcm3KKMHYI-dUtC4CATZVwSkhEAbmP4j9SEHPe5a8jor4A1juG52iVXq2hF7e3J2xwvLZVbS-gKKzx_zOqkk8YDLBnHyRaIlis_9HYpUQmdU5dlGokz3yI1MtajeOg0MTMgYmsrTqz8T18zyEbxn2AB0KmQrxxT8tPX1i3QZe2iWp799oASpUuHusId4jB74BRhV2uc"/>
+</div>
+<div class="bg-surface-container-low p-4 rounded-[1.5rem] rounded-bl-none text-on-background border border-[#e8d6c2]/30 shadow-sm">
+<div class="flex gap-1.5 items-center h-4">
+<div class="w-1.5 h-1.5 bg-primary/40 rounded-full animate-bounce"></div>
+<div class="w-1.5 h-1.5 bg-primary/40 rounded-full animate-bounce [animation-delay:0.2s]"></div>
+<div class="w-1.5 h-1.5 bg-primary/40 rounded-full animate-bounce [animation-delay:0.4s]"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="fixed bottom-32 left-0 w-full flex justify-center px-6 pointer-events-none">
+<div class="relative pointer-events-auto">
+<div class="absolute inset-0 bg-primary/10 rounded-full blur-3xl animate-pulse"></div>
+<button class="relative w-24 h-24 bg-primary text-on-primary rounded-full flex items-center justify-center shadow-2xl active:scale-90 transition-all duration-300 mic-glow group border-4 border-[#fff2de]">
+<span class="material-symbols-outlined text-4xl group-hover:scale-110 transition-transform">mic</span>
+<div class="absolute -top-1 -right-1 w-8 h-8 bg-secondary rounded-full border-2 border-background flex items-center justify-center">
+<span class="material-symbols-outlined text-[16px] text-white" style="font-variation-settings: 'FILL' 1;">graphic_eq</span>
+</div>
+</button>
+</div>
+</section>
+</main>
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-8 pt-4 bg-[#fff8f2]/80 dark:bg-stone-950/80 backdrop-blur-xl rounded-t-[3rem] shadow-[0_-4px_24px_rgba(35,26,6,0.06)]">
+<a class="flex flex-col items-center justify-center text-[#4d453c] dark:text-stone-400 px-5 py-2 tap-highlight-none active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined mb-1">medical_services</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[11px] font-semibold tracking-wide">健康</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#78582f] to-[#dbb281] text-white rounded-full px-5 py-2 tap-highlight-none active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined mb-1">chat_bubble</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[11px] font-semibold tracking-wide">沟通</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#4d453c] dark:text-stone-400 px-5 py-2 hover:text-[#78582f] dark:hover:text-[#dbb281] tap-highlight-none active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined mb-1">group</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[11px] font-semibold tracking-wide">社区</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#4d453c] dark:text-stone-400 px-5 py-2 hover:text-[#78582f] dark:hover:text-[#dbb281] tap-highlight-none active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined mb-1">pets</span>
+<span class="font-['Plus_Jakarta_Sans'] text-[11px] font-semibold tracking-wide">陪伴</span>
+</a>
+</nav>
+</body></html>

@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+
+<html lang="zh"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-tint": "#9b3d37",
+              "on-tertiary-fixed": "#4b4600",
+              "secondary-dim": "#005671",
+              "surface-bright": "#f7f6f3",
+              "secondary-container": "#90dbff",
+              "primary": "#9b3d37",
+              "on-tertiary-container": "#5e5810",
+              "on-surface-variant": "#5b5c5a",
+              "error-dim": "#a70138",
+              "inverse-primary": "#f8847b",
+              "on-primary-fixed-variant": "#611211",
+              "surface": "#f7f6f3",
+              "tertiary-container": "#f7ee96",
+              "secondary": "#006381",
+              "surface-container-lowest": "#ffffff",
+              "on-background": "#2e2f2d",
+              "surface-container-high": "#e3e3df",
+              "primary-dim": "#8b312c",
+              "background": "#f7f6f3",
+              "outline-variant": "#adadab",
+              "on-primary": "#ffefed",
+              "on-primary-container": "#540809",
+              "inverse-on-surface": "#9d9d9a",
+              "on-tertiary-fixed-variant": "#69621a",
+              "on-primary-fixed": "#170000",
+              "on-surface": "#2e2f2d",
+              "primary-container": "#f8847b",
+              "secondary-fixed": "#90dbff",
+              "error": "#b41340",
+              "outline": "#767775",
+              "tertiary": "#635d15",
+              "inverse-surface": "#0d0f0d",
+              "surface-variant": "#ddddd9",
+              "surface-dim": "#d4d5d1",
+              "on-secondary-fixed": "#00394c",
+              "tertiary-fixed-dim": "#e9df8a",
+              "secondary-fixed-dim": "#7bcef4",
+              "surface-container-low": "#f1f1ee",
+              "primary-fixed-dim": "#e8786e",
+              "tertiary-dim": "#575107",
+              "surface-container": "#e8e8e5",
+              "on-error": "#ffefef",
+              "on-secondary": "#e5f5ff",
+              "surface-container-highest": "#ddddd9",
+              "on-secondary-fixed-variant": "#005872",
+              "on-error-container": "#510017",
+              "tertiary-fixed": "#f7ee96",
+              "on-tertiary": "#fff5a0",
+              "error-container": "#f74b6d",
+              "on-secondary-container": "#004e66",
+              "primary-fixed": "#f8847b"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Be Vietnam Pro"],
+              "label": ["Be Vietnam Pro"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .calendar-grid {
+            display: grid;
+            grid-template-columns: repeat(7, 1fr);
+            gap: 12px;
+        }
+        .blur-edge {
+            mask-image: radial-gradient(circle, black 60%, transparent 100%);
+            -webkit-mask-image: radial-gradient(circle, black 60%, transparent 100%);
+        }
+        .glass-spark {
+            background: linear-gradient(135deg, rgba(155, 61, 55, 0.1) 0%, rgba(144, 219, 255, 0.1) 100%);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body min-h-screen pb-32">
+<!-- Top Navigation Bar -->
+<header class="w-full pt-4 pb-2 bg-transparent sticky top-0 z-40">
+<div class="flex justify-between items-center px-6 w-full max-w-2xl mx-auto">
+<button class="hover:opacity-70 transition-opacity active:scale-95 duration-200 text-[#9b3d37] dark:text-[#ffb4ab]">
+<span class="material-symbols-outlined" data-icon="chevron_left">chevron_left</span>
+</button>
+<h1 class="font-['Plus_Jakarta_Sans'] text-lg font-bold tracking-tight text-[#9b3d37] dark:text-[#ffb4ab]">2026年3月</h1>
+<button class="hover:opacity-70 transition-opacity active:scale-95 duration-200 text-[#9b3d37] dark:text-[#ffb4ab]">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</header>
+<main class="max-w-2xl mx-auto px-6 mt-8">
+<!-- Weekday Labels -->
+<div class="grid grid-cols-7 mb-4 text-center">
+<span class="text-on-surface-variant font-medium text-xs">SUN</span>
+<span class="text-on-surface-variant font-medium text-xs">MON</span>
+<span class="text-on-surface-variant font-medium text-xs">TUE</span>
+<span class="text-on-surface-variant font-medium text-xs">WED</span>
+<span class="text-on-surface-variant font-medium text-xs">THU</span>
+<span class="text-on-surface-variant font-medium text-xs">FRI</span>
+<span class="text-on-surface-variant font-medium text-xs">SAT</span>
+</div>
+<!-- Calendar Grid -->
+<div class="calendar-grid">
+<!-- First row starts on Sunday for March 2026 -->
+<!-- Past Dates: March 1-11 -->
+<div class="aspect-square relative rounded-xl overflow-hidden group">
+<img class="w-full h-full object-cover blur-sm opacity-90 scale-110" data-alt="Golden Retriever playing in park" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsn6VPT9pSQXPuzxZ3470hzL3B1P9D8i_BU7pFHVLy0q1XxUwN8NDwivwx0TnU9hds035R8jPLv0miayqqKRBwp0UBp5chzKjwH5KNcqW1HIThFL4uj2imSnT6fp27V-uYuMzaYPzlT_w8EMYA1pbCDz0dcYGTgOI3JKwfye9GeY_OYTLkcKn8X9oU5iRKkN0cfuX7cVT_N1ncAlIYiQWuzECmaat8NoHJLKQii2zw9UWfMvz57q3UAMz8ZaargsU0jkuLOsBg9uY"/>
+<div class="absolute inset-0 flex items-center justify-center bg-black/10">
+<span class="text-white font-bold text-lg drop-shadow-md">1</span>
+</div>
+</div>
+<div class="aspect-square relative rounded-xl overflow-hidden group">
+<img class="w-full h-full object-cover blur-sm opacity-90 scale-110" data-alt="Close up of a cute beagle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPV03gWsB7I7e1HDnyZvD07w9gndQoRZNrQF3Z7JnCwd86tI5Z9rkIuuk3Q55m3feQiLT0Y_EG47uVV9WOMeyCGsyiuPxSutUPQm_Ep8AGMAoyLgOav22hYhUgG4D2CagweTHnJXzx_oU6p5foWn11R19yUyRVX0vVZohn41hHEUk0xsn-xtRgmrOh9eOKnH2eneaiXA7PSi0Rs9ZM6bhhl-VruapKljdo1IG5ZxGzn7sP-1tppNuoC0SUeTyHlGEPD0hzWdBLuwY"/>
+<div class="absolute inset-0 flex items-center justify-center bg-black/10">
+<span class="text-white font-bold text-lg drop-shadow-md">2</span>
+</div>
+</div>
+<div class="aspect-square relative rounded-xl overflow-hidden group">
+<img class="w-full h-full object-cover blur-sm opacity-90 scale-110" data-alt="Dog wearing colorful bandana" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnICz4S_SJp9BXAUIyWegfgvHFfzlQ2WUn8xBRxB-7KpysvW-I_uEmgBm_HYyZN2FLQPNG-rWzLCfsS99SyQjRYXSsVLx9Z6qKhpmMKWDKXkNjbrmBELo_Ze6w57CSxhZThlexlYacpnvU7d4pD5bdYtip34zDlSB_SgeJRweeWh46h_MJRvaVO8bWRmWHUU3VCorCo5LbDQDyzjib6tFhiCabzTTY1VuvuBJRyr3oScpNegOFRslEWbXgmv6wYr7mChLNWrXY-Uo"/>
+<div class="absolute inset-0 flex items-center justify-center bg-black/10">
+<span class="text-white font-bold text-lg drop-shadow-md">3</span>
+</div>
+</div>
+<div class="aspect-square relative rounded-xl overflow-hidden group">
+<img class="w-full h-full object-cover blur-sm opacity-90 scale-110" data-alt="Fluffy puppy sitting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHWwGY22kTnrkTstMD6nIpUJjbXfNehdrHQUPWt4ah0XX-1Dgc5Ozt4UIzMv0x4mRk8yYnsYN3tLo-vsuDgnujIVdObikVxYQGFr4xHtHN9YoT3n_FSI6U5OgBezlDayEbqRruSQ0sDzuoZjMZROteTT-kcT1kdQjzFeEp-CsnA3izvhFaC_ldWhGFRI2Qqsd5zOwNP3U6b63oCUSDD81AN6EF7vePSKiIW0bxSLqAc8iao1wd05cl4FWNOrvEqHFop6ewEETefeE"/>
+<div class="absolute inset-0 flex items-center justify-center bg-black/10">
+<span class="text-white font-bold text-lg drop-shadow-md">4</span>
+</div>
+</div>
+<div class="aspect-square relative rounded-xl overflow-hidden group">
+<img class="w-full h-full object-cover blur-sm opacity-90 scale-110" data-alt="Cat playing with toy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCn10zIiM41vtqL-jWh_OE-bEYNEFTLp6Vz6Yr6N9ZGTsWrnnl2Q_lKhQMfqWM7c9gHhqHpegb919cI8iq2_lyk6xhB7Pah4lxOmf4123G26YIh6dNbDwSyhWYwZXAsIA0q29-GX3ErUR4poFHEVW8yl6YJrGZiuzzSbp6eAM2_4i-JmNnOeG-fWGxlRH-CVkKgaTuApVm_PPrt3bP_ox0rnab4OnstL2i81inBY6dmJJwTko5oQn7pngtwKp4p9foCNYvp7mf9o8"/>
+<div class="absolute inset-0 flex items-center justify-center bg-black/10">
+<span class="text-white font-bold text-lg drop-shadow-md">5</span>
+</div>
+</div>
+<div class="aspect-square relative rounded-xl overflow-hidden group">
+<img class="w-full h-full object-cover blur-sm opacity-90 scale-110" data-alt="Pug looking at camera" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4ofbr94R7VkZnD-Pd_0kztM-A9Jscl4MTo8IRtq1uEeLPdJmOYpjtb0rZqMTn5Nd_ZugTQTGk_pv9z8MVT5Tb-OvUzlMJZz-LkmW7Z0b3IjlIeJfvCCU6iTJjRWaiDiNwF9CfpphYBCg0G2z_aoMrVataNRlyXT1C4PIHd9yqTyaBS-hYwUEpxSsFRQaniIrqtINY0ENQAFpZ9dERMBKgWfDhpxzPjhxs0F2kwUc-w8I9VST4mfgcoacEHy2eeVo4YLhVdMl1W60"/>
+<div class="absolute inset-0 flex items-center justify-center bg-black/10">
+<span class="text-white font-bold text-lg drop-shadow-md">6</span>
+</div>
+</div>
+<div class="aspect-square relative rounded-xl overflow-hidden group">
+<img class="w-full h-full object-cover blur-sm opacity-90 scale-110" data-alt="Dog catching a ball" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBy4x4hFhkkixQ68IEYPjbfTG59BIYevXXiKcdl7h1g9wk4lB-tZkhSZvD2dAWurNRXO9a0LSsh1JSDBUmBIW8un4AC1lWqkQ1mD6AvrVphpIBGHlLy1VuIB2_BuaHMYnRC6lM8vsV7PzGNZyihWVMx4IKqs7rOkFJ9NBqQDIcTp-DY9c_eiFTbGe_5S_2FXG7RU9JRXj7iiRVQq-pWxZzGVgJGy47M30YdNivp3Dwystus0fn8sk5xw3V0ZCg37W9uHcOb293l4A4"/>
+<div class="absolute inset-0 flex items-center justify-center bg-black/10">
+<span class="text-white font-bold text-lg drop-shadow-md">7</span>
+</div>
+</div>
+<div class="aspect-square relative rounded-xl overflow-hidden group">
+<img class="w-full h-full object-cover blur-sm opacity-90 scale-110" data-alt="Calico cat sleeping" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-Mf8cWu3YOwEgM4LxAQhdqlNkcYssf0dexTxQA0i4IsOQZe8kBryHNjs71CI8Rt3u8e214OyL0W1Nuck6fJPR1Gk2Z2hsuO1j5iJeegNPr7g8zOhpWQiRVzgMkKd7xzbFMJ_QbzG0bdBC5vE7xUaq9yO-_9bWPuEvyca-viGl_9unrMTN9qEI4syEMI8n8Y32Ri6ayDfOA38v4WgeNFokKdD5PFBfId_cGp3fpmqKSYjMBdrikCBpIdugl6Q1SPs8-itpKwzicCA"/>
+<div class="absolute inset-0 flex items-center justify-center bg-black/10">
+<span class="text-white font-bold text-lg drop-shadow-md">8</span>
+</div>
+</div>
+<div class="aspect-square relative rounded-xl overflow-hidden group">
+<img class="w-full h-full object-cover blur-sm opacity-90 scale-110" data-alt="Dog running on grass" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_OGtjEJ0NUw06Bny0W2yH9rIYNOlfry-EmcUDyP1kE-u1gwtqz_DNovQMI_nop2tZ6ByDi4OEW0IGHGL-OVff9G5Cb-ABgYNyuYIfI64_OTrxULoQ_at994B7wzq80V6C6IAdLp6LR29syqkfq5FoaYaq-0_ukARg86TagvfJAOS0SKxzpF4JS0Iewx_hqpEdfWfllLH1d03Egp1gqA9s7M6Q0on16Q7AgVtQASVX6qt5JnaHaaaTtEAU4PbBL3YTVmjgkVpQDtI"/>
+<div class="absolute inset-0 flex items-center justify-center bg-black/10">
+<span class="text-white font-bold text-lg drop-shadow-md">9</span>
+</div>
+</div>
+<div class="aspect-square relative rounded-xl overflow-hidden group">
+<img class="w-full h-full object-cover blur-sm opacity-90 scale-110" data-alt="Small dog on a sofa" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSuoVHJt7kdVqEHTOpgTHA_xXQ21MF1pI99HV_OYmElttrCmZy1aJr8Z95WfGpcHf2EtCPoRbfkol0qcxlNON9_-ZJJaAMqG0kYS7_ZvBBHgjsnPAKcgVQUFNLqr8558-kltzf8I-V_AQ9rJd7otKOM7jhmYQqaS_C6ahtupxbLkCV2vSXx2OPUYC403p3NdUUwfd5WHNUJ2zjbh0ASYTiFnm4FaRXijlz3QwxwDRk8BU4Sgm-ixeyc2vhQaBPkD4CTTNo_NkB3x8"/>
+<div class="absolute inset-0 flex items-center justify-center bg-black/10">
+<span class="text-white font-bold text-lg drop-shadow-md">10</span>
+</div>
+</div>
+<div class="aspect-square relative rounded-xl overflow-hidden group">
+<img class="w-full h-full object-cover blur-sm opacity-90 scale-110" data-alt="Pet grooming session" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAD6BPiULt0rDJhGTHVDAn9aqgp67WdHfIwoOiHomD3T758LtJicUbbjSiC3LYahUpMMU5cfXtBvh7TmcffHTsOOous-RuqNW1kcpG5yixHQtYrCTtTrGK_2AOjtqQPuoNKI_xFT-hNbm23uF35f61jR0ZlH0ooYHW_6sYN1q-1amkMQfjPsHUu1af3lq655FAzVYGvY2KOMEHluNnJr56N6zzLxJhSlISWLKFRqPowYaXEbVw993p6Nn9sYHq-yfu161l0hwha38M"/>
+<div class="absolute inset-0 flex items-center justify-center bg-black/10">
+<span class="text-white font-bold text-lg drop-shadow-md">11</span>
+</div>
+</div>
+<!-- Today: March 12 -->
+<button class="aspect-square relative rounded-xl border-4 border-primary border-dashed bg-primary-container/10 flex flex-col items-center justify-center group active:scale-95 transition-all">
+<div class="absolute inset-0 rounded-[0.6rem] shadow-[0_0_15px_rgba(155,61,55,0.3)] group-hover:shadow-[0_0_20px_rgba(155,61,55,0.5)]"></div>
+<span class="material-symbols-outlined text-primary/40 text-4xl mb-1" data-icon="add">add</span>
+<span class="text-[10px] font-bold text-primary uppercase tracking-widest">记录今天</span>
+<span class="absolute top-1 left-2 text-[10px] font-bold text-primary/60">12</span>
+</button>
+<!-- Future Dates: March 13-31 -->
+<!-- We need 19 more slots to reach 31, plus filler for a 7x5 grid (35 slots) -->
+<div class="aspect-square rounded-xl bg-surface-container-low flex items-center justify-center opacity-40">
+<span class="text-on-surface font-semibold text-lg">13</span>
+</div>
+<div class="aspect-square rounded-xl bg-surface-container-low flex items-center justify-center opacity-40">
+<span class="text-on-surface font-semibold text-lg">14</span>
+</div>
+<div class="aspect-square rounded-xl bg-surface-container-low flex items-center justify-center opacity-40">
+<span class="text-on-surface font-semibold text-lg">15</span>
+</div>
+<div class="aspect-square rounded-xl bg-surface-container-low flex items-center justify-center opacity-40">
+<span class="text-on-surface font-semibold text-lg">16</span>
+</div>
+<div class="aspect-square rounded-xl bg-surface-container-low flex items-center justify-center opacity-40">
+<span class="text-on-surface font-semibold text-lg">17</span>
+</div>
+<div class="aspect-square rounded-xl bg-surface-container-low flex items-center justify-center opacity-40">
+<span class="text-on-surface font-semibold text-lg">18</span>
+</div>
+<div class="aspect-square rounded-xl bg-surface-container-low flex items-center justify-center opacity-40">
+<span class="text-on-surface font-semibold text-lg">19</span>
+</div>
+<div class="aspect-square rounded-xl bg-surface-container-low flex items-center justify-center opacity-40">
+<span class="text-on-surface font-semibold text-lg">20</span>
+</div>
+<div class="aspect-square rounded-xl bg-surface-container-low flex items-center justify-center opacity-40">
+<span class="text-on-surface font-semibold text-lg">21</span>
+</div>
+<div class="aspect-square rounded-xl bg-surface-container-low flex items-center justify-center opacity-40">
+<span class="text-on-surface font-semibold text-lg">22</span>
+</div>
+<div class="aspect-square rounded-xl bg-surface-container-low flex items-center justify-center opacity-40">
+<span class="text-on-surface font-semibold text-lg">23</span>
+</div>
+<div class="aspect-square rounded-xl bg-surface-container-low flex items-center justify-center opacity-40">
+<span class="text-on-surface font-semibold text-lg">24</span>
+</div>
+<div class="aspect-square rounded-xl bg-surface-container-low flex items-center justify-center opacity-40">
+<span class="text-on-surface font-semibold text-lg">25</span>
+</div>
+<div class="aspect-square rounded-xl bg-surface-container-low flex items-center justify-center opacity-40">
+<span class="text-on-surface font-semibold text-lg">26</span>
+</div>
+<div class="aspect-square rounded-xl bg-surface-container-low flex items-center justify-center opacity-40">
+<span class="text-on-surface font-semibold text-lg">27</span>
+</div>
+<div class="aspect-square rounded-xl bg-surface-container-low flex items-center justify-center opacity-40">
+<span class="text-on-surface font-semibold text-lg">28</span>
+</div>
+<div class="aspect-square rounded-xl bg-surface-container-low flex items-center justify-center opacity-40">
+<span class="text-on-surface font-semibold text-lg">29</span>
+</div>
+<div class="aspect-square rounded-xl bg-surface-container-low flex items-center justify-center opacity-40">
+<span class="text-on-surface font-semibold text-lg">30</span>
+</div>
+<div class="aspect-square rounded-xl bg-surface-container-low flex items-center justify-center opacity-40">
+<span class="text-on-surface font-semibold text-lg">31</span>
+</div>
+<!-- Empty slots to finish 7x5 grid -->
+<div class="aspect-square rounded-xl bg-transparent"></div>
+<div class="aspect-square rounded-xl bg-transparent"></div>
+<div class="aspect-square rounded-xl bg-transparent"></div>
+</div>
+<!-- AI Insight Spark Component (Contextual) -->
+<div class="mt-12 glass-spark rounded-xl p-6 border border-white/20">
+<div class="flex items-center gap-3 mb-2">
+<span class="material-symbols-outlined text-primary" data-icon="auto_awesome">auto_awesome</span>
+<h3 class="font-headline font-bold text-primary">月度小结预览</h3>
+</div>
+<p class="text-on-surface-variant text-sm leading-relaxed">
+                本月你已经和宠物一起创造了 11 个珍贵瞬间。3月12日是一个特别的日子，别忘了记录下今天的互动喔！
+            </p>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-10 h-24 bg-[#e8e8e5]/80 dark:bg-[#2e2f2d]/80 backdrop-blur-xl rounded-t-[3rem] shadow-[0_-10px_40px_rgba(46,47,45,0.04)]">
+<button class="flex flex-col items-center justify-center text-[#2e2f2d] dark:text-[#e8e8e5] opacity-50 hover:scale-105 transition-transform active:scale-90 duration-200">
+<span class="material-symbols-outlined mb-1" data-icon="calendar_month">calendar_month</span>
+<span class="font-['Be_Vietnam_Pro'] text-[11px] font-semibold">Monthly Review</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#2e2f2d] dark:text-[#e8e8e5] opacity-50 hover:scale-105 transition-transform active:scale-90 duration-200">
+<span class="material-symbols-outlined mb-1" data-icon="settings">settings</span>
+<span class="font-['Be_Vietnam_Pro'] text-[11px] font-semibold">Settings</span>
+</button>
+</nav>
+<!-- FAB (Suppressed based on hierarchy rules for record/details page, but keeping calendar primary) -->
+</body></html>

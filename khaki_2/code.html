@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hans"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>宠友 PawPal - 社区</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Be_Vietnam+Pro:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#78582f",
+              "on-primary": "#ffffff",
+              "primary-container": "#ffeccb",
+              "on-primary-container": "#2a1a00",
+              "secondary": "#dbb281",
+              "on-secondary": "#1e1b16",
+              "background": "#fff8f2",
+              "on-background": "#231a06",
+              "surface": "#fff2de",
+              "on-surface": "#231a06",
+              "surface-variant": "#f0e1cf",
+              "on-surface-variant": "#4d453c",
+              "outline": "#7e766b",
+              "khaki": "#D2B48C",
+              "sand": "#F5F5DC"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {
+              "DEFAULT": "1.5rem",
+              "lg": "2rem",
+              "xl": "2.5rem",
+              "full": "9999px"
+            },
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        body { min-height: 100dvh; background-color: #fff8f2; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body min-h-screen">
+<!-- TopAppBar (Shared Component) -->
+<header class="fixed top-0 w-full z-50 flex items-center justify-between px-6 py-4 bg-[#fff2de] dark:bg-stone-900 shadow-sm">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary/20">
+<img alt="Pet owner and golden retriever profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwn6E2-bk7SJaiygFlT69rrQ0etDNDvt1i4CtXTuU-iSgzvP5U17NF7FyTX99ZDHvL7-DIsCfDnS8_flfHTNpNUsK0DlanuRFlvoUX18GfM4wZiXTNQhgLjPKljD9j77TCNug-mKqoqMFVs28UmhIElcZBQVvVYYFn2Wsr1hvilyaDiXMWxNJm0bVDPN1oyYCoHiZyqQVK9FU2vrNy5txozArlNOoTl6MWFeSSSP2IH1O5wo8ib-mz-JHjwCUASVlREMu08t0W9Hk"/>
+</div>
+<h1 class="text-2xl font-extrabold tracking-tight text-[#78582f] dark:text-[#dbb281] font-headline">宠友 PawPal</h1>
+</div>
+<button class="material-symbols-outlined text-[#78582f] dark:text-[#dbb281] scale-95 active:opacity-80 transition-all duration-300" data-icon="notifications">notifications</button>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-3xl mx-auto space-y-12">
+<!-- Local Pet Meetups -->
+<section class="space-y-6">
+<div class="flex justify-between items-end">
+<h2 class="font-headline text-2xl font-bold tracking-tight px-1 text-on-background">附近聚会</h2>
+<span class="text-primary font-label text-sm font-semibold cursor-pointer hover:underline">查看全部</span>
+</div>
+<div class="flex overflow-x-auto gap-5 hide-scrollbar -mx-6 px-6 pb-2">
+<!-- Meetup Card 1 -->
+<div class="flex-shrink-0 w-72 group cursor-pointer active:scale-[0.98] transition-all">
+<div class="relative h-48 rounded-[2rem] overflow-hidden mb-3 bg-surface-variant">
+<img class="w-full h-full object-cover transition-transform group-hover:scale-105 duration-500" data-alt="Dogs playing in a green park" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC56UWNCH02eP7Ej1au1sFMF3NxDqXjdl-beIGJyWvHP9cYJkXBmfHgYo8fMAiP0irKe71L4PxYSFk90IVWuA8AmOLfVj1S0hITeDZo32XwtEEmbTBO8zy6PFpoB1iBwxTJan3k2wYQ8vZAlpG5YKb4FrCv1f6LlVnJ3hmC4vyx67UJfKMTwat2xbicKyjX3BUW26tacEWTS5ln5YX9wqgUFDmju6i7IN43V3GM6AQRn_NfnqRsfo2Cqay2IWTj0R_PE79B8tu9wqg"/>
+<div class="absolute top-4 left-4 bg-background/90 backdrop-blur-md px-4 py-1.5 rounded-full text-[10px] font-bold tracking-wider text-primary shadow-sm">本周六 14:00</div>
+</div>
+<div class="px-2">
+<h3 class="font-headline font-bold text-lg leading-tight text-on-background">奥森公园萨摩耶大聚会</h3>
+<p class="text-on-surface-variant text-sm flex items-center gap-1 mt-1 font-medium">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+                        奥林匹克森林公园 · 北园
+                    </p>
+</div>
+</div>
+<!-- Meetup Card 2 -->
+<div class="flex-shrink-0 w-72 group cursor-pointer active:scale-[0.98] transition-all">
+<div class="relative h-48 rounded-[2rem] overflow-hidden mb-3 bg-surface-variant">
+<img class="w-full h-full object-cover transition-transform group-hover:scale-105 duration-500" data-alt="Cozy cat cafe interior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPgDDTN3UK1-ZApyD6cH1WT9SzT2ysdM4WRI54NqafTyH1axpXRPXkRl4e9u0FdhbrP1wwMn3ddbsRZIEEixkFhQY6zQvmYnGMSzlYPfflqrVtyb3GQvDW8PVVWT5YsjCTv0V9ZXmGcicqbLVUSdPcLpJX7c6RlzApQFVN441A6bu7R864eCDeML2O8KZ7EHJJLUuiiOz1_nb40EfNMHuFb_ZRbWsP_RTtObtjZf8IWaw3Fg1wFBXABc1h9Cc8EMiTobRmy5DCu5s"/>
+<div class="absolute top-4 left-4 bg-background/90 backdrop-blur-md px-4 py-1.5 rounded-full text-[10px] font-bold tracking-wider text-primary shadow-sm">本周日 10:00</div>
+</div>
+<div class="px-2">
+<h3 class="font-headline font-bold text-lg leading-tight text-on-background">猫咪摄影分享交流沙龙</h3>
+<p class="text-on-surface-variant text-sm flex items-center gap-1 mt-1 font-medium">
+<span class="material-symbols-outlined text-sm" data-icon="location_on">location_on</span>
+                        三里屯 喵呜咖啡馆
+                    </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Pet Expert Q&A (Khaki Refresh) -->
+<section class="relative bg-gradient-to-br from-[#f0e1cf] to-[#fff2de] rounded-[2.5rem] p-8 border border-[#78582f]/10 shadow-sm">
+<div class="flex items-start gap-5">
+<div class="w-14 h-14 bg-white rounded-full flex items-center justify-center shadow-md">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="psychology" style="font-variation-settings: 'FILL' 1;">psychology</span>
+</div>
+<div class="flex-1">
+<div class="flex items-center gap-3 mb-2">
+<span class="font-headline font-extrabold text-sm text-primary tracking-wide uppercase">AI 宠物专家咨询</span>
+<div class="px-3 py-1 bg-primary/10 rounded-full text-[10px] font-bold text-primary border border-primary/20">在线答疑</div>
+</div>
+<h3 class="font-headline font-bold text-xl mb-3 text-on-background leading-tight">如何缓解幼犬换牙期的焦虑？</h3>
+<p class="text-on-surface-variant text-sm mb-6 leading-relaxed font-medium">
+                    “可以尝试冷冻干净的湿毛巾或专门的磨牙玩具。在食物中加入一点泡软的冻干，减少对牙龈的直接刺激...”
+                </p>
+<button class="bg-primary text-white px-8 py-3 rounded-full text-sm font-bold active:scale-95 transition-all shadow-lg shadow-primary/30">向专家提问</button>
+</div>
+</div>
+</section>
+<!-- Community Vertical Feed -->
+<section class="space-y-10">
+<h2 class="font-headline text-2xl font-bold tracking-tight px-1 text-on-background">精选故事</h2>
+<!-- Story Card 1 -->
+<article class="bg-white rounded-[2.5rem] overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-lg transition-all duration-300">
+<div class="flex items-center gap-3 p-6">
+<div class="w-12 h-12 rounded-full overflow-hidden border-2 border-surface-variant">
+<img class="w-full h-full object-cover" data-alt="Portrait of a female pet owner" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1_zZVawWbPjyZGcpSXBerCIidWmdkGJH3QmvA3cBBUda-MSU_hzoj22TUlmVArDuIp1QfUjia2Hx2hBUwksJDYsxM0nrZ1kMhYS0t1XQAued40yM1_D7yh3D4kCDv9IKeVdSoQC5I9N9OubyFKdR0FSbzvI_pbnZtyU3_chrHi_7isnKL0xxrXSU7zhDgjgnkk6R9ixIWrj_72S6w0RRjqkJQKYIbHR7u1mtbMnLNz4ErKDQWyy4LlesQnypbuz1111sWIkDWPPM"/>
+</div>
+<div>
+<div class="font-bold text-base text-on-background">豆奶麻麻</div>
+<div class="text-[11px] text-on-surface-variant/70 font-bold uppercase tracking-wider">2小时前 · 北京</div>
+</div>
+<button class="ml-auto material-symbols-outlined text-outline" data-icon="more_horiz">more_horiz</button>
+</div>
+<div class="aspect-square w-full px-4">
+<img class="w-full h-full object-cover rounded-[2rem]" data-alt="Beautiful ginger cat looking at camera" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOi71mvMBUVIXs3JPzGlJZpNXgqXH4XjDT655lGLviCb23dd6fZuRsSZmzElMHt6yvGg5TV0JNgyVt-gconG7jJCu2zT5Slz9vudH8raJuFYRJqeu039y08llCDt33Cs9cJmeg-r5n47ocmDIr0Bz3wUScY8--1tXTPqMercNv3zsTqJKf9BOQq8HXfL1qylc2bZaVuy7fT4I7scDyKFXF51vj0VESiaM3-oXDYlSKI10Tktr9LrKFv7_5LqKMqd9u-gVYlkCtVgc"/>
+</div>
+<div class="p-8 space-y-4">
+<h4 class="font-headline font-bold text-2xl leading-tight text-on-background">分享一下豆奶最近的“社恐”名场面 🐱</h4>
+<p class="text-on-surface-variant text-base leading-relaxed font-medium">
+                    今天带豆奶去洗澡，结果这只平时在家里称王称霸的小猫咪，一到店里就钻进我怀里死活不肯出来，真的太怂了哈哈。
+                </p>
+<div class="flex items-center gap-8 pt-4 border-t border-surface-variant">
+<button class="flex items-center gap-2 text-primary active:scale-110 transition-transform">
+<span class="material-symbols-outlined text-2xl" data-icon="favorite">favorite</span>
+<span class="text-sm font-bold">1.2k</span>
+</button>
+<button class="flex items-center gap-2 text-on-surface-variant active:scale-110 transition-transform">
+<span class="material-symbols-outlined text-2xl" data-icon="chat_bubble">chat_bubble</span>
+<span class="text-sm font-bold">84</span>
+</button>
+<button class="flex items-center gap-2 text-on-surface-variant ml-auto active:scale-110 transition-transform">
+<span class="material-symbols-outlined text-2xl" data-icon="bookmark">bookmark</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Story Card 2 -->
+<article class="bg-white rounded-[2.5rem] overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.04)]">
+<div class="flex items-center gap-3 p-6">
+<div class="w-12 h-12 rounded-full overflow-hidden border-2 border-surface-variant">
+<img class="w-full h-full object-cover" data-alt="Male pet owner avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqmlIBenfNDYz1s1A7SWvMSfZG_gXMAc5ITr6snqbwp7lCteox4sqpbUarTB422oB0r4uwNcSgqlixRPuzzGcEsy4ImrxPsSDqZiC9OSJAPUtnB-r6OkuiCOT87GBhLZ9crVJuqA7rMg7xoGAGKV71nDGTHrMaeS-uajKO5eQhYYEFGNSc5TNwFDKJvuns-mNLUNQcyCn4M5egJYVnYeU0ggdM_NbS0UUU-HuNWGb1nNUtRpRKoGpYMf7ao_WSInH1OhOmYyeckjA"/>
+</div>
+<div>
+<div class="font-bold text-base text-on-background">阿亮与修修</div>
+<div class="text-[11px] text-on-surface-variant/70 font-bold uppercase tracking-wider">5小时前 · 上海</div>
+</div>
+<button class="ml-auto material-symbols-outlined text-outline" data-icon="more_horiz">more_horiz</button>
+</div>
+<div class="aspect-[4/3] w-full px-4">
+<img class="w-full h-full object-cover rounded-[2rem]" data-alt="Golden Retriever playing in water" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoi9okc96VVQzxs8cX_HcWdhib6O_kGekZAQImWvLe7li5DUpO44s7MI5xVCB_lDCo8MpIWh_qcKI7u5cUkX9JGCI8przQROa0haCHMLCTCB7nK2p3E3ZoMahSzbL5JzvwxxoFsLrp_NcAb8nV7WuFU0wlbv_ZUkL2S9MDpPmo20SDnCe8rgnAeLcnLnpZgz9SDtgaAMgNJR24__zshU1p6tcZpEWyCDwUFUr8fw9mF94S_Z-2ZZ4t00K0pMYJh_pTv48nelTp6cQ"/>
+</div>
+<div class="p-8 space-y-4">
+<h4 class="font-headline font-bold text-2xl leading-tight text-on-background">又是被大金毛治愈的一天 ☀️</h4>
+<p class="text-on-surface-variant text-base leading-relaxed font-medium">
+                    早起带修修去公园晨跑，阳光洒在它金色的毛发上，那一刻觉得所有的工作压力都消失了。狗狗真的是世界上最温柔的生物。
+                </p>
+<div class="flex items-center gap-8 pt-4 border-t border-surface-variant">
+<button class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-2xl" data-icon="favorite">favorite</span>
+<span class="text-sm font-bold">856</span>
+</button>
+<button class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-2xl" data-icon="chat_bubble">chat_bubble</span>
+<span class="text-sm font-bold">32</span>
+</button>
+<button class="flex items-center gap-2 text-on-surface-variant ml-auto">
+<span class="material-symbols-outlined text-2xl" data-icon="bookmark">bookmark</span>
+</button>
+</div>
+</div>
+</article>
+</section>
+</main>
+<!-- BottomNavBar (Shared Component) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-8 pt-4 bg-[#fff8f2]/80 dark:bg-stone-950/80 backdrop-blur-xl rounded-t-[3rem] shadow-[0_-4px_24px_rgba(35,26,6,0.06)] border-t border-primary/5">
+<!-- Health -->
+<a class="flex flex-col items-center justify-center text-[#4d453c] dark:text-stone-400 px-5 py-2 tap-highlight-none active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="medical_services">medical_services</span>
+<span class="font-headline text-[11px] font-semibold tracking-wide">健康</span>
+</a>
+<!-- Communication -->
+<a class="flex flex-col items-center justify-center text-[#4d453c] dark:text-stone-400 px-5 py-2 tap-highlight-none active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="chat_bubble">chat_bubble</span>
+<span class="font-headline text-[11px] font-semibold tracking-wide">沟通</span>
+</a>
+<!-- Community (Active) -->
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#78582f] to-[#dbb281] text-white rounded-full px-5 py-2 tap-highlight-none active:scale-90 transition-transform duration-200 shadow-md" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="group" style="font-variation-settings: 'FILL' 1;">group</span>
+<span class="font-headline text-[11px] font-semibold tracking-wide">社区</span>
+</a>
+<!-- Companionship -->
+<a class="flex flex-col items-center justify-center text-[#4d453c] dark:text-stone-400 px-5 py-2 tap-highlight-none active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="pets">pets</span>
+<span class="font-headline text-[11px] font-semibold tracking-wide">陪伴</span>
+</a>
+</nav>
+<!-- FAB: Post Button -->
+<button class="fixed right-6 bottom-32 w-16 h-16 bg-primary text-white rounded-full flex items-center justify-center shadow-2xl shadow-primary/40 active:scale-90 transition-transform z-40 border-4 border-white/50">
+<span class="material-symbols-outlined text-3xl font-bold" data-icon="add">add</span>
+</button>
+</body></html>
